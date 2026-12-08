@@ -134,7 +134,9 @@ estudiantes; el `INNER JOIN` con `Estudiantes` la deja fuera a propósito.
 
 - El acervo real de los otros 6 tipos de recurso (`docs/plantilla-carga-acervo.sql`
   ya tiene las llamadas listas con sólo los huecos).
-- 2 docentes más para llegar a los 5 del enunciado.
+- ~~2 docentes más para llegar a los 5 del enunciado.~~ **Listo:** Lizbeth
+  Alejandra Hernández González (88022) y Ana Luz Polo Estrella (76395) se
+  cargaron el 8 de diciembre. La base quedó en 18 personas.
 - El número de personal de Hernández Calderón.
 - ~~Integrantes, matrículas, roles, grupo, docente y fecha de entrega.~~ **Listo:** el equipo
   los entregó en el Doc compartido y ya están puestos en el `README.md`, en las cabeceras de los

@@ -13,7 +13,7 @@ y exactamente qué falta. Es el punto de partida para quien retome el trabajo.
 | --- | ---: | --- | --- |
 | **1 — Análisis y modelado** | 5 | **Completo** | — |
 | **2 — DDL** | 2 | **Completo y probado** | — |
-| **3 — DML vía SP** | 12 | **Completo y probado** | Ampliar acervo a los 6 tipos restantes y sumar 2 docentes (opcional, ver §5) |
+| **3 — DML vía SP** | 12 | **Completo y probado** | Ampliar acervo a los 6 tipos restantes (opcional, ver §5) |
 | **4 — DQL vía SP** | 8 | **Completo y probado** | — |
 | **5 — Seguridad DCL** | 2 | **Completo y probado** | — |
 | **6 — Reporte final** | 6 | **Redactado** | Integrantes, roles, grupo, docente, logos y 2 capturas |
@@ -79,7 +79,7 @@ la transacción, `THROW` con códigos propios 50001–50053, `TRY/CATCH` con
 | Tabla | Filas | | Tabla | Filas |
 | --- | ---: | --- | --- | ---: |
 | TiposRecurso | 7 | | Prestamos | 9 |
-| PersonasFEI | 16 | | DetallesPrestamos | 10 |
+| PersonasFEI | 18 | | DetallesPrestamos | 10 |
 | Estudiantes | 13 | | Sanciones | 5 |
 | Profesores | 3 | | Autores | 5 |
 | Materiales | 5 | | MaterialesAutores | 5 |
@@ -161,7 +161,7 @@ de que alguien note la diferencia.
 | Bloque | Fuente | Naturaleza |
 | --- | --- | --- |
 | 7 políticas de circulación | `Politicas_de_Circulacion.xlsx` | Real |
-| 13 estudiantes y 3 docentes | Formulario "Respuestas proyecto BD 1.1" | Real, con consentimiento expreso |
+| 13 estudiantes y 5 docentes | Formulario "Respuestas proyecto BD 1.1" | Real, con consentimiento expreso |
 | 5 obras con 5 ejemplares | Inventario `Prestamos.xlsx` (tesis en CD) | Real |
 | 9 folios y 5 sanciones | Construidos por el equipo | **Simulados** sobre personas y ejemplares reales |
 
@@ -236,9 +236,9 @@ vaciar los datos en `docs/plantilla-carga-acervo.sql`, que ya trae las llamadas
 listas con sólo los huecos por llenar. **No se inventó nada a propósito**: el
 enunciado exige acervo verídico.
 
-En esa misma plantilla están los bloques para los **2 docentes** que faltarían
-para los 5 del enunciado, y para la carrera y el semestre de quienes el
-formulario no lo preguntó.
+Los **2 docentes** que faltaban ya se cargaron el 8 de diciembre, así que el
+requisito de 5 maestros quedó cubierto. En la plantilla siguen los bloques para
+la carrera y el semestre de quienes el formulario no lo preguntó.
 
 ---
 

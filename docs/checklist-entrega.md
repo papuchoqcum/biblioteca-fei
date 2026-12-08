@@ -7,7 +7,7 @@ archivo corresponde al del `README.md`; la versión anterior de 35→40 puntos q
 | :-: | :--- | :-: | :--- | :--- |
 | [x] | **1. Análisis y modelado** | 5 | Matriz de requerimientos, reglas de negocio, diccionario de datos, diagrama de Chen con agregación, modelo relacional inicial y modelo normalizado hasta 4FN justificado. | Completo |
 | [x] | **2. DDL** | 2 | Base, tablas, PK/FK, `CHECK` y `UNIQUE`; tablas *Plural PascalCase*, atributos *camelCase*, foráneas con sufijo `_FK` y restricciones nombradas. | Completo: 19 tablas, 73 restricciones nombradas |
-| [~] | **3. DML vía SP** | 12 | Recursos verídicos; entrevistas a 10 estudiantes ajenos al equipo y 5 maestros; préstamos del 15 nov al 15 dic de 2026; actualización con `GETDATE()` y sanciones mediante procedimientos. | Implementado. Estudiantes: 13 de 10. **Docentes: 3 de 5** |
+| [x] | **3. DML vía SP** | 12 | Recursos verídicos; entrevistas a 10 estudiantes ajenos al equipo y 5 maestros; préstamos del 15 nov al 15 dic de 2026; actualización con `GETDATE()` y sanciones mediante procedimientos. | Completo: 13 estudiantes de 10 y 5 docentes de 5 |
 | [x] | **4. DQL vía SP** | 8 | Historial y conteo por usuario; circulación e inventario por clasificación; auditoría y adeudos totales de estudiantes. Con `JOIN`, agregaciones y `GROUP BY` / `HAVING`. | Completo: 3 procedimientos `sps_` ejecutados |
 | [x] | **5. Seguridad (DCL)** | 2 | Usuarios, roles y permisos; pruebas permitidas y denegadas de los tres perfiles. | Completo: 3 roles, 3 usuarios `WITHOUT LOGIN` |
 | [x] | **6. Reporte final** | 6 | PDF con los siete apartados oficiales, logotipos institucionales y evidencias legibles. | Completo: 22 páginas, con logos y las 2 capturas |

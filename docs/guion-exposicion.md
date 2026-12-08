@@ -33,14 +33,15 @@ calculan".** Todo lo demás cuelga de ahí.
 | Restricciones con nombre | **73** (19 PK, 20 FK, 18 CHECK, 13 UNIQUE, 3 DEFAULT) |
 | Procedimientos almacenados | **15** (los 13 del profe + 2 nuestros) |
 | Roles / usuarios de BD | **3 / 3** |
-| Personas cargadas | **16** (13 estudiantes + 3 docentes) |
+| Personas cargadas | **18** (13 estudiantes + 5 docentes) |
 | Obras / ejemplares | **5 / 5** |
 | Folios de préstamo | **9** |
 | Renglones de detalle | **10** (uno más que folios: el folio 6 lleva 2 ejemplares) |
 | Ejemplares alcanzados por el `GETDATE()` masivo | **5** |
 | Sanciones | **5**, suman **$22.00** |
 | Celdas de notebook ejecutadas | **79** (23 + 17 + 39), **0 fallos** |
-| Páginas del reporte final | **20** |
+| Páginas del reporte final | **22** |
+| Renglones del reporte 1 | **18** (9 con préstamo, 9 sin ninguno) |
 
 **Las 5 multas, por si pregunta el desglose:** $7 (Gael, folio 6), $6 (Ivonne,
 folio 7), $4 (Jonathan, folio 2 — congelada porque ya devolvió), $3 (profa.
@@ -103,7 +104,7 @@ parámetros *antes* de abrir la transacción, `THROW` con códigos propios
 | Bloque | Fuente | Naturaleza |
 | --- | --- | --- |
 | 7 políticas de circulación | `Politicas_de_Circulacion.xlsx` de la biblioteca | Real |
-| 13 estudiantes + 3 docentes | Formulario de entrevistas del equipo | Real, con consentimiento |
+| 13 estudiantes + 5 docentes | Formulario de entrevistas del equipo | Real, con consentimiento |
 | 5 obras / 5 ejemplares | Inventario de tesis digitalizadas en CD | Real |
 | 9 folios y 5 sanciones | Construidos por nosotros | **Simulados** sobre personas y ejemplares reales |
 
@@ -153,7 +154,7 @@ esperados.
 
 ### 3.6 Fase 6 — Reporte final (6 pts)
 
-20 páginas, los 7 apartados del README, con los dos diagramas incrustados y las
+22 páginas, los 7 apartados del README, con los dos diagramas incrustados y las
 salidas reales de los tres reportes tabuladas.
 
 ### 3.7 Los dos errores que encontramos (esto vale oro)
@@ -191,7 +192,7 @@ quedes corto con las tuyas.
 | **La matriz de requerimientos** (REQ-01 a REQ-12) | Del equipo. Nosotros le añadimos las columnas de implementación y verificación. |
 | **Las políticas de circulación reales** (`Politicas_de_Circulacion.xlsx`) | Las consiguió el equipo en la biblioteca. **Es la fuente de los 7 tipos de recurso y de todas las políticas que el sistema calcula.** Sin eso el proyecto no tendría datos verídicos. |
 | **El inventario del acervo** (`Prestamos.xlsx`, las tesis en CD) | Del equipo. Es todo el acervo real cargado. |
-| **Las entrevistas** (13 estudiantes y los docentes) | Las aplicó el equipo con el formulario "Respuestas proyecto BD 1.1". Son las 16 personas de la base. |
+| **Las entrevistas** (13 estudiantes y los docentes) | Las aplicó el equipo con el formulario "Respuestas proyecto BD 1.1". Son las 18 personas de la base. |
 | **La hoja de cardinalidades** | Del equipo. De ahí salen las reglas 1:1, 1:N y M:N que implementamos. |
 | **La organización del Drive y del repositorio** | Del equipo. |
 
@@ -368,10 +369,21 @@ préstamos, devoluciones, sanciones y los tres reportes; `usrAlumno` y
 permitido y lo denegado para los tres.
 
 **P: ¿Los datos son reales?**
-R: Las personas y el acervo sí: 16 personas entrevistadas con su consentimiento
+R: Las personas y el acervo sí: 18 personas entrevistadas con su consentimiento
 y el inventario de la biblioteca. Los préstamos del periodo los construimos
 nosotros, porque los préstamos reales que conseguimos son de agosto y
 septiembre, fuera de la ventana del enunciado. Está documentado en el reporte.
+
+**P: Un docente aparece con `SIN-DATO` en el número de personal. ¿Por qué?**
+R: Porque no lo conseguimos y es la llave primaria de `Profesores`, así que no
+podía ir vacía. En vez de inventar un número lo marcamos con un valor que se
+distingue a simple vista de un dato real. Preferimos un hueco visible a un dato
+falso que parezca verdadero.
+
+**P: ¿Por qué las matrículas no llevan la `z` inicial?**
+R: Porque la `z` es prefijo del correo institucional
+(`zs25014308@estudiantes.uv.mx`), no de la matrícula. En `Estudiantes.matricula`
+va `S25014308`. Fue parte de la limpieza de datos: venían mezcladas.
 
 **P: ¿Por qué hay procedimientos `00a` y `00b` que no están en la numeración?**
 R: Son adiciones nuestras. `00a` siembra los catálogos y `00b` tiene la lógica
@@ -428,7 +440,7 @@ errores reales del proyecto no se veían en el código sino en los resultados.
 | **F2** | Restricciones con nombre | ✅ | 73 (19 PK, 20 FK, 18 CHECK, 13 UNIQUE, 3 DEFAULT) |
 | **F3** | Recursos del acervo verídicos | ✅ parcial | 5 obras reales (tesis en CD). Los otros 6 tipos siguen vacíos: no se inventó nada |
 | **F3** | Entrevistas a 10 estudiantes ajenos al equipo | ✅ | 13 estudiantes cargados |
-| **F3** | Entrevistas a 5 maestros | ⚠️ 3 de 5 | faltan 2 docentes |
+| **F3** | Entrevistas a 5 maestros | ✅ | 5 docentes cargados |
 | **F3** | Préstamos del 15-nov al 15-dic 2026 | ✅ | 9 folios del 16 al 29 de noviembre |
 | **F3** | Inserciones mediante procedimientos | ✅ | 11 `spi_`, ningún `INSERT` suelto |
 | **F3** | Actualización con `GETDATE()` vía SP | ✅ | `spa_fecha_prestamo`, 5 filas afectadas |
@@ -440,19 +452,23 @@ errores reales del proyecto no se veían en el código sino en los resultados.
 | **F5** | Usuarios y roles de base de datos | ✅ | 3 roles, 3 usuarios |
 | **F5** | Control de permisos | ✅ | sólo `EXECUTE`, ninguno sobre tablas |
 | **F5** | Pruebas de lo permitido y lo denegado | ✅ | 6 pruebas, 6 resultados esperados |
-| **F6** | Portada institucional | ⚠️ | faltan logos e integrantes |
+| **F6** | Portada institucional | ✅ | logos oficiales de UV y FEI, los 5 integrantes, docente, grupo y fecha |
 | **F6** | Introducción y justificación | ✅ | reporte §1 |
 | **F6** | Ingeniería y modelado (resumen técnico) | ✅ | reporte §2 |
 | **F6** | Implementación DDL/DML/SP | ✅ | reporte §3 |
 | **F6** | Consultas analíticas con código y resultados | ✅ | reporte §4 |
 | **F6** | Evidencias: notebooks con outputs | ✅ | los 3, 79 celdas, 0 fallos |
-| **F6** | Evidencias: capturas de Docker y VS Code | ❌ | hay que tomarlas |
+| **F6** | Evidencias: capturas de Docker y VS Code | ✅ | figuras 18 y 19 del reporte |
 | **F6** | Conclusiones grupales | ✅ | reporte §7.1 y §7.2 |
-| **F6** | Conclusiones individuales | ⚠️ | una por integrante |
+| **F6** | Conclusiones individuales | ⚠️ 3 de 5 | faltan Sair y Santiago |
 | **Gral.** | Control de versiones con Git | ✅ | repositorio con historial |
 | **Gral.** | Sin contraseñas ni credenciales en el repo | ✅ | usuarios `WITHOUT LOGIN`; `.env` **nunca** se subió al repo |
 | **Gral.** | Procedencia de los datos documentada | ✅ | reporte §3.2 y `docs/estado-del-proyecto.md` |
 | **Gral.** | Datos identificables acordados | ✅ | sin teléfonos; nombres y correos con consentimiento |
 
-**Cuenta final: 32 requisitos completos, 4 pendientes y todos son trámite**
-(2 docentes, logos, capturas y conclusiones individuales).
+**Cuenta final: 36 requisitos completos de 38.** Los dos que no están al 100 %:
+
+- **El acervo** sigue en 5 obras reales (tesis en CD). Los otros 6 tipos están en
+  cero porque no se inventó nada, y eso se defiende: el reporte 2 muestra los
+  ceros como la foto fiel del inventario.
+- **Las conclusiones individuales** van 3 de 5: faltan las de Sair y Santiago.

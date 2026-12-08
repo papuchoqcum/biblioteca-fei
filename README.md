@@ -171,7 +171,7 @@ Las seis fases están implementadas y ejecutadas contra la instancia local de SQ
 | :--- | :--- |
 | **1. Modelado** | Diagrama de Chen con agregación, modelo relacional inicial y normalizado hasta 4FN, matriz de requerimientos, reglas de negocio y diccionario de datos (`01_modelado/`). |
 | **2. DDL** | 19 tablas y 73 restricciones nombradas (19 `PK_`, 20 `FK_`, 18 `CK_`, 13 `UQ_`, 3 `DF_`) con la nomenclatura institucional. |
-| **3. DML** | 15 procedimientos almacenados; 16 personas reales entrevistadas (13 estudiantes y 3 docentes), 5 materiales con 5 ejemplares, 9 préstamos dentro de la ventana 2026-11-15 a 2026-12-15, actualización masiva con `GETDATE()` y 5 sanciones. |
+| **3. DML** | 15 procedimientos almacenados; 18 personas reales entrevistadas (13 estudiantes y 5 docentes), 5 materiales con 5 ejemplares, 9 préstamos dentro de la ventana 2026-11-15 a 2026-12-15, actualización masiva con `GETDATE()` y 5 sanciones. |
 | **4. DQL** | Los 3 reportes obligatorios encapsulados en procedimientos `sps_`, con `JOIN`, funciones de agregación y `GROUP BY` / `HAVING`. |
 | **5. DCL** | 3 roles y 3 usuarios `WITHOUT LOGIN`, con pruebas permitidas y denegadas de cada perfil mediante `EXECUTE AS USER` / `REVERT`. |
 | **6. Reporte** | `04_entrega_final/reporte-final.pdf` con los siete apartados oficiales. |

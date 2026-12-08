@@ -187,7 +187,6 @@ Las seis fases están implementadas y ejecutadas contra la instancia local de SQ
 Los préstamos quedan entre 2026-11-15 y 2026-12-15. `GETDATE()` se registra como fecha real de ejecución, sin alterar artificialmente el reloj.
 
 ### Material de apoyo
-- `docs/guion-exposicion.md`: guion de la exposición y banco de preguntas.
 - `docs/entrega-fase2-ddl.md`, `docs/evidencia-fase2-ejecucion.md`, `docs/evidencia-fases-3-4-5.md`: bitácora de cada fase.
 - `docs/plantillas/reporte-final.md`: fuente editable del reporte final.
 - `docs/plantilla-carga-acervo.sql`: plantilla para dar de alta más acervo real.

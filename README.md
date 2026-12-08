@@ -158,8 +158,8 @@ Cada equipo deberá incluir obligatoriamente en `04_entrega_final/reporte-final.
 | Luis Antonio Cardenas Martinez | S25024906 | Student CEO |
 | Carlos Alexander Castillo Sosa | S25014308 | Especialista en Consultas DQL/SP |
 | Pablo Uriel Melchor Carrera | S25014276 | Analista de Requerimientos y Datos |
-| Sair Gamaliel Saucedo Luvian | S25014261 | Integrante de desarrollo |
-| Santiago Yacid Castillo Gonzalez | S25014253 | Integrante de desarrollo |
+| Sair Gamaliel Saucedo Luvian | S25014261 | Especialista en Modelado y Diccionario de Datos |
+| Santiago Yacid Castillo Gonzalez | S25014253 | Soporte de Modelado y Documentación |
 
 **Equipo 4** · Grupo: Bases de Datos, 3er semestre · Docente: Max William Millan Martinez · Fecha de entrega: 08/12/2026.
 

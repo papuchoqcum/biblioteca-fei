@@ -463,7 +463,7 @@ errores reales del proyecto no se veían en el código sino en los resultados.
 | **F6** | Conclusiones individuales | ⚠️ 3 de 5 | faltan Sair y Santiago |
 | **Gral.** | Control de versiones con Git | ✅ | repositorio con historial |
 | **Gral.** | Sin contraseñas ni credenciales en el repo | ✅ | usuarios `WITHOUT LOGIN`; `.env` **nunca** se subió al repo |
-| **Gral.** | Procedencia de los datos documentada | ✅ | reporte §3.2 y `docs/estado-del-proyecto.md` |
+| **Gral.** | Procedencia de los datos documentada | ✅ | reporte §3.2 |
 | **Gral.** | Datos identificables acordados | ✅ | sin teléfonos; nombres y correos con consentimiento |
 
 **Cuenta final: 36 requisitos completos de 38.** Los dos que no están al 100 %:

@@ -177,8 +177,6 @@ Las seis fases están implementadas y ejecutadas contra la instancia local de SQ
 | **6. Reporte** | `04_entrega_final/reporte-final.pdf` con los siete apartados oficiales. |
 | **Notebooks** | 79 celdas ejecutadas con los outputs guardados y los errores esperados identificados. |
 
-El avance detallado por fase y los pendientes están en `docs/estado-del-proyecto.md`.
-
 ### Cómo reproducir el proyecto
 
 1. Levantar SQL Server 2022 en Docker y conectar el kernel SQL de VS Code a la instancia local.
@@ -189,7 +187,6 @@ El avance detallado por fase y los pendientes están en `docs/estado-del-proyect
 Los préstamos quedan entre 2026-11-15 y 2026-12-15. `GETDATE()` se registra como fecha real de ejecución, sin alterar artificialmente el reloj.
 
 ### Material de apoyo
-- `docs/estado-del-proyecto.md`: estado por fase, conteos verificados y pendientes.
 - `docs/guion-exposicion.md`: guion de la exposición y banco de preguntas.
 - `docs/entrega-fase2-ddl.md`, `docs/evidencia-fase2-ejecucion.md`, `docs/evidencia-fases-3-4-5.md`: bitácora de cada fase.
 - `docs/plantillas/reporte-final.md`: fuente editable del reporte final.

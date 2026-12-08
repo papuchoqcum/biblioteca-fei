@@ -1,0 +1,22 @@
+# Normaliza los archivos de texto a LF dentro del repositorio.
+* text=auto
+
+# Binarios: git NO debe tocarles los saltos de linea.
+# El reporte-final.pdf lo genera reportlab con filtro ASCII85, asi que casi no
+# trae bytes nulos y la heuristica de git lo confundia con texto. Con
+# core.autocrlf=true eso le metia CRLF al clonar en Windows y rompia el PDF.
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.webp  binary
+*.xlsx  binary
+*.xls   binary
+*.docx  binary
+*.zip   binary
+
+# Los notebooks son JSON: texto, pero siempre con LF para que no cambie el
+# archivo entero segun quien lo guarde.
+*.ipynb text eol=lf
+*.sql   text eol=lf
+*.md    text eol=lf

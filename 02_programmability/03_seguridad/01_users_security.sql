@@ -3,6 +3,7 @@ GO
 /* ============================================================
    Fase 5 (DCL) - Usuarios, roles y permisos
    Autor: Luis (Student CEO) | Requerimientos/RN: RF-09, RT-03
+   Con apoyo de la Inteligencia Artificial "Claude", mediante su versión "Pro" con "ClaudeCode" 
    ------------------------------------------------------------
    Decision importante sobre credenciales:
    los tres usuarios se crean WITHOUT LOGIN, es decir, existen dentro de la

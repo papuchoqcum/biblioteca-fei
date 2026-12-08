@@ -1,7 +1,7 @@
 -- ============================================================
 -- Proyecto Integrador: Biblioteca FEI
 -- Fase 2 (DDL) - Script 01: creacion de la base de datos
--- Equipo 4 | Grupo: Bases de Datos 3er semestre | Docente: Max William Millan Martinez
+-- Equipo 4 | Grupo: Bases de Datos 3er Semestre | Docente: Max William Millan Martinez
 -- Motor: SQL Server 2022 (contenedor Docker sql_server_fei)
 -- ============================================================
 -- Obligatorio: atributos camelCase, iniciando con minuscula.

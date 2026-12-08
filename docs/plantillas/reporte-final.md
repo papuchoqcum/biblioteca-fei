@@ -1,6 +1,6 @@
 # Sistema de Gestión y Control para la Biblioteca de la FEI
 
-> Plantilla del reporte final. Sustituir los campos pendientes con información y evidencias reales.
+> Fuente editable del reporte final. El PDF entregable se genera a partir de este contenido y vive en `04_entrega_final/reporte-final.pdf`.
 
 
 ## 1. Portada institucional
@@ -8,8 +8,9 @@
 - Insertar logotipos oficiales de la Universidad Veracruzana y FEI.
 - Experiencia educativa: **Bases de Datos**.
 - Título: *Sistema de Gestión y Control para la Biblioteca de la FEI*.
-- Integrantes y roles: Student CEO, Arquitecto de Base de Datos, Especialista en Consultas DQL/SP y otros que correspondan. [Completar]
-- Fecha de entrega y nombre del docente: [Completar]
+- Integrantes y roles: Luis Antonio Cardenas Martinez (Student CEO), Carlos Alexander Castillo Sosa (Especialista en Consultas DQL/SP), Pablo Uriel Melchor Carrera, Sair Gamaliel Saucedo Luvian y Santiago Yacid Castillo Gonzalez.
+- Equipo 4, grupo Bases de Datos 3er semestre.
+- Fecha de entrega: 08/12/2026. Docente: Max William Millan Martinez.
 
 
 ## 2. Introducción y justificación

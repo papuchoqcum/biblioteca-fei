@@ -40,9 +40,10 @@ BEGIN
     SELECT v.t FROM (VALUES ('Estudiante'), ('Docente'), ('Administrativo')) AS v(t)
     WHERE NOT EXISTS (SELECT 1 FROM TiposUsuario tu WHERE tu.tipoUsuario = v.t);
 
-    -- carreras confirmadas hasta ahora
-    -- TODO equipo: agregar aqui las demas carreras de la FEI conforme se
-    -- confirmen con los entrevistados (el formulario no preguntó la carrera).
+    -- Carreras. Solo se registra la carrera confirmada con los entrevistados:
+    -- el formulario aplicado no preguntaba la carrera, asi que no se dan de alta
+    -- valores sin respaldo. El INSERT es idempotente, de modo que al confirmarse
+    -- una carrera nueva basta agregarla a la lista VALUES y volver a ejecutar.
     INSERT INTO Carreras (nombreCarrera)
     SELECT v.c FROM (VALUES ('Lic. en Ingenieria de Software')) AS v(c)
     WHERE NOT EXISTS (SELECT 1 FROM Carreras ca WHERE ca.nombreCarrera = v.c);

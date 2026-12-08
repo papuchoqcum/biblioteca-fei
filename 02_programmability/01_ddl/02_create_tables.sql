@@ -1,7 +1,7 @@
 -- ============================================================
 -- Proyecto Integrador: Biblioteca FEI
 -- Fase 2 (DDL) - Script 02: creacion de tablas
--- Equipo: [Completar] | Grupo: [Completar]
+-- Equipo 4 | Grupo: Bases de Datos 3er semestre | Docente: Max William Millan Martinez
 -- ============================================================
 -- Convenciones obligatorias del proyecto:
 --   tablas  -> Plural PascalCase   (Usuarios, Ejemplares, Prestamos)

@@ -98,8 +98,9 @@ los outputs visibles, más las capturas de Docker, que es el formato que evalúa
 
 ## 3. Lo que falta y hay que preguntarle al profe
 
-1. **¿El proyecto vale 35 o 40 puntos?** El `README.md` dice 35 y el
-   `docs/checklist-entrega.md` dice 40, y no coinciden en Fase 1 (5 vs 7) ni en Fase 2 (2 vs 5).
+1. ~~**¿El proyecto vale 35 o 40 puntos?**~~ **RESUELTO:** son **35 puntos**. El profesor lo
+   corrigió el 20 de noviembre; `docs/checklist-entrega.md` ya quedó alineado al desglose del
+   `README.md` (Fase 1: 5, Fase 2: 2, Fase 3: 12, Fase 4: 8, Fase 5: 2, Fase 6: 6).
 2. **¿Cuántas actualizaciones con `GETDATE()` y cuántas sanciones se evalúan?** El README no lo
    fija; la plantilla sugiere 6 y 8.
 3. **Las políticas reales traen 7 tipos de préstamo, pero el repo solo tiene 6 SPs de inserción

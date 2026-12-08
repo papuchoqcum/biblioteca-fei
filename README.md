@@ -151,34 +151,50 @@ Cada equipo deberá incluir obligatoriamente en `04_entrega_final/reporte-final.
 ---
 
 
-## Inicio del equipo y uso de esta plantilla
+## Equipo y datos de la entrega
 
-| Integrante | Matrícula | Rol | Responsabilidad |
-| --- | --- | --- | --- |
-| [Completar] | [Completar] | Student CEO | [Completar] |
-| [Completar] | [Completar] | Arquitecto de Base de Datos | [Completar] |
-| [Completar] | [Completar] | Especialista en Consultas DQL/SP | [Completar] |
+| Integrante | Matrícula | Rol |
+| --- | --- | --- |
+| Luis Antonio Cardenas Martinez | zs25024906 | Student CEO |
+| Carlos Alexander Castillo Sosa | zs25014308 | Especialista en Consultas DQL/SP |
+| Pablo Uriel Melchor Carrera | zs25014276 | Integrante de desarrollo |
+| Sair Gamaliel Saucedo Luvian | zs25014261 | Integrante de desarrollo |
+| Santiago Yacid Castillo Gonzalez | zs25014253 | Integrante de desarrollo |
 
-Grupo: [Completar]. Docente: [Completar]. Fecha de entrega: [Completar].
+**Equipo 4** · Grupo: Bases de Datos, 3er semestre · Docente: Max William Millan Martinez · Fecha de entrega: 08/12/2026.
 
-Los archivos suministrados son plantillas pendientes de completar. Los PNG son lienzos de reserva, los PDF son guías y los notebooks aún no tienen ejecuciones. Sustituirlos por el trabajo y las salidas reales del equipo antes de entregar.
+### Estado de la entrega
 
-### Primeros pasos
-1. Completar `docs/configuracion-entorno.md` y configurar Docker, SQL Server y el kernel SQL en VS Code.
-2. Completar las fuentes de `docs/plantillas/` y exportar los PDF a las rutas oficiales. Abrir y completar el diccionario XLSX. Crear diagramas y guardar sus fuentes en `docs/diagramas/`.
-3. Implementar el DDL. Ejecutar `01_create_database.sql` y después `02_create_tables.sql`.
-4. Implementar los procedimientos en orden global 01–13: primero altas 01–08, después actualización 09, sanciones 10 y reportes 11–13, aunque estén en subcarpetas distintas. Definir seguridad y probar cada perfil.
-5. Completar los tres notebooks, ejecutar contra la base local y guardar outputs visibles. Las celdas SQL no llevan un kernel ficticio: seleccionar el kernel instalado compatible con SQL Server. MSSQL permite trabajar con scripts, pero la ejecución de `.ipynb` requiere soporte de kernel adicional.
-6. Integrar el reporte final con los siete apartados oficiales y revisar `docs/checklist-entrega.md`.
+Las seis fases están implementadas y ejecutadas contra la instancia local de SQL Server 2022 en Docker (contenedor `sql_server_fei`). Resumen verificado contra la base:
 
-La plantilla contiene seis espacios de actualización y ocho de sanción como apoyo de trabajo. El README original no fija esas cantidades: confirmar la cantidad evaluable con el docente. Los datos de inicio de préstamos sí deben quedar entre 2026-11-15 y 2026-12-15; GETDATE() debe registrarse como fecha real de ejecución, sin alterar artificialmente el reloj.
+| Fase | Lo entregado |
+| :--- | :--- |
+| **1. Modelado** | Diagrama de Chen con agregación, modelo relacional inicial y normalizado hasta 4FN, matriz de requerimientos, reglas de negocio y diccionario de datos (`01_modelado/`). |
+| **2. DDL** | 19 tablas y 73 restricciones nombradas (19 `PK_`, 20 `FK_`, 18 `CK_`, 13 `UQ_`, 3 `DF_`) con la nomenclatura institucional. |
+| **3. DML** | 15 procedimientos almacenados; 16 personas reales entrevistadas (13 estudiantes y 3 docentes), 5 materiales con 5 ejemplares, 9 préstamos dentro de la ventana 2026-11-15 a 2026-12-15, actualización masiva con `GETDATE()` y 5 sanciones. |
+| **4. DQL** | Los 3 reportes obligatorios encapsulados en procedimientos `sps_`, con `JOIN`, funciones de agregación y `GROUP BY` / `HAVING`. |
+| **5. DCL** | 3 roles y 3 usuarios `WITHOUT LOGIN`, con pruebas permitidas y denegadas de cada perfil mediante `EXECUTE AS USER` / `REVERT`. |
+| **6. Reporte** | `04_entrega_final/reporte-final.pdf` con los siete apartados oficiales. |
+| **Notebooks** | 79 celdas ejecutadas con los outputs guardados y los errores esperados identificados. |
+
+El avance detallado por fase y los pendientes están en `docs/estado-del-proyecto.md`.
+
+### Cómo reproducir el proyecto
+
+1. Levantar SQL Server 2022 en Docker y conectar el kernel SQL de VS Code a la instancia local.
+2. Ejecutar el DDL: `02_programmability/01_ddl/01_create_database.sql` y después `02_create_tables.sql`.
+3. Crear los procedimientos en orden global 01–13 (altas 01–08, actualización 09, sanciones 10, reportes 11–13, aunque estén en subcarpetas distintas) y después `03_seguridad/01_users_security.sql`.
+4. Abrir los notebooks de `03_notebooks/` y ejecutarlos en orden 01 → 02 → 03.
+
+Los préstamos quedan entre 2026-11-15 y 2026-12-15. `GETDATE()` se registra como fecha real de ejecución, sin alterar artificialmente el reloj.
 
 ### Material de apoyo
-- `docs/plantillas/`: fuentes editables de los tres PDF.
-- `docs/diagramas/`: instrucciones para guardar fuentes de los diagramas.
-- `docs/registro-fuentes.csv`: trazabilidad de recursos y entrevistas, con identificadores de referencia.
-- `docs/matriz-permisos.csv`: permisos esperados y pruebas por identidad.
-- `docs/checklist-entrega.md`: control de los 40 puntos y requisitos de cierre.
+- `docs/estado-del-proyecto.md`: estado por fase, conteos verificados y pendientes.
+- `docs/guion-exposicion.md`: guion de la exposición y banco de preguntas.
+- `docs/entrega-fase2-ddl.md`, `docs/evidencia-fase2-ejecucion.md`, `docs/evidencia-fases-3-4-5.md`: bitácora de cada fase.
+- `docs/plantillas/reporte-final.md`: fuente editable del reporte final.
+- `docs/plantilla-carga-acervo.sql`: plantilla para dar de alta más acervo real.
+- `docs/checklist-entrega.md`: control de los 35 puntos y requisitos de cierre.
 
 ### Control de versiones
 Cada equipo debe registrar avances con commits descriptivos. No subir contraseñas, archivos de base de datos ni credenciales guardadas en outputs. Los recursos y entrevistas deben ser reales; documentar la procedencia y acordar qué datos identificables se incluyen en el repositorio. El docente publicará el repositorio base; los alumnos clonarán o crearán su copia según la modalidad indicada.

@@ -136,6 +136,8 @@ estudiantes; el `INNER JOIN` con `Estudiantes` la deja fuera a propósito.
   ya tiene las llamadas listas con sólo los huecos).
 - 2 docentes más para llegar a los 5 del enunciado.
 - El número de personal de Hernández Calderón.
-- Integrantes, matrículas, roles, grupo, nombre del docente y fecha de entrega,
-  que es lo que todavía aparece como `[Completar]` en las cabeceras.
+- ~~Integrantes, matrículas, roles, grupo, docente y fecha de entrega.~~ **Listo:** el equipo
+  los entregó en el Doc compartido y ya están puestos en el `README.md`, en las cabeceras de los
+  dos scripts DDL y en los tres notebooks. Faltan sólo el rol y la responsabilidad concreta de
+  los integrantes 3, 4 y 5.
 - Sacar el `.env` del Drive.

@@ -191,14 +191,25 @@ sí entran, porque el proyecto los pide y las personas dieron su consentimiento.
 
 ## 5. Lo que falta
 
-### A. Datos administrativos (sólo el equipo los tiene)
-En `04_entrega_final/reporte-final.pdf` (campos resaltados en ámbar), en el
-`README.md` y en la cabecera de los tres notebooks
-(`Equipo: [Completar] | Grupo: [Completar] | Docente: [Completar]`):
-- nombres, matrículas y roles de los integrantes (*Student CEO*, Arquitecto de
-  Base de Datos, Especialista en Consultas DQL/SP);
-- grupo, nombre del docente y fecha de entrega;
-- la reflexión individual de cada quien (apartado 7.3 del reporte).
+### A. Datos administrativos
+
+**Ya resuelto (7 de diciembre).** El equipo llenó el Doc compartido y esos datos
+quedaron puestos en el `README.md`, en las cabeceras de los dos scripts DDL, en
+los tres notebooks y en la portada del `reporte-final.pdf`:
+
+| Dato | Valor |
+| :--- | :--- |
+| Equipo | Equipo 4 |
+| Grupo | Bases de Datos, 3er semestre |
+| Docente | Max William Millan Martinez |
+| Fecha de entrega | 08/12/2026 |
+| Integrantes | Luis Antonio Cardenas Martinez (zs25024906), Carlos Alexander Castillo Sosa (zs25014308), Pablo Uriel Melchor Carrera (zs25014276), Sair Gamaliel Saucedo Luvian (zs25014261), Santiago Yacid Castillo Gonzalez (zs25014253) |
+
+**Sigue pendiente**, y es lo único que queda resaltado en ámbar en el PDF:
+- el **rol y la responsabilidad** de los integrantes 3, 4 y 5 (los de Luis y
+  Carlos ya están);
+- la **reflexión individual** de los integrantes 3, 4 y 5 (apartado 7.3 del
+  reporte; las de Luis y Carlos ya están redactadas).
 
 ### B. Dos logos y dos capturas
 - Logotipos oficiales de la UV y de la FEI en la portada del reporte.

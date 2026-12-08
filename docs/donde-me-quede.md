@@ -141,3 +141,5 @@ estudiantes; el `INNER JOIN` con `Estudiantes` la deja fuera a propósito.
   dos scripts DDL y en los tres notebooks. Faltan sólo el rol y la responsabilidad concreta de
   los integrantes 3, 4 y 5.
 - Sacar el `.env` del Drive.
+- ~~Los dos logos y las dos capturas.~~ **Listo:** el equipo los subió el 7 de
+  diciembre y ya están en el reporte y en `04_entrega_final/evidencias/`.

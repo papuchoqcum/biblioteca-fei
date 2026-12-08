@@ -10,14 +10,14 @@ archivo corresponde al del `README.md`; la versión anterior de 35→40 puntos q
 | [~] | **3. DML vía SP** | 12 | Recursos verídicos; entrevistas a 10 estudiantes ajenos al equipo y 5 maestros; préstamos del 15 nov al 15 dic de 2026; actualización con `GETDATE()` y sanciones mediante procedimientos. | Implementado. Estudiantes: 13 de 10. **Docentes: 3 de 5** |
 | [x] | **4. DQL vía SP** | 8 | Historial y conteo por usuario; circulación e inventario por clasificación; auditoría y adeudos totales de estudiantes. Con `JOIN`, agregaciones y `GROUP BY` / `HAVING`. | Completo: 3 procedimientos `sps_` ejecutados |
 | [x] | **5. Seguridad (DCL)** | 2 | Usuarios, roles y permisos; pruebas permitidas y denegadas de los tres perfiles. | Completo: 3 roles, 3 usuarios `WITHOUT LOGIN` |
-| [~] | **6. Reporte final** | 6 | PDF con los siete apartados oficiales, logotipos institucionales y evidencias legibles. | Redactado (20 páginas). **Faltan logos y 2 capturas** |
+| [x] | **6. Reporte final** | 6 | PDF con los siete apartados oficiales, logotipos institucionales y evidencias legibles. | Completo: 22 páginas, con logos y las 2 capturas |
 
 ## Requisitos de cierre
 
 - [x] Tres notebooks ejecutados con outputs visibles y errores esperados identificados (79 celdas, sin fallos inesperados).
 - [x] Ningún marcador `[Completar]` ni `TODO` pendiente en el repositorio.
-- [ ] Logotipos oficiales de la UV y de la FEI en PNG, en la portada del reporte.
-- [ ] Captura de Docker con `sql_server_fei` en *running* y captura de VS Code ejecutando los procedimientos.
+- [x] Logotipos oficiales de la UV y de la FEI en PNG, en la portada del reporte.
+- [x] Captura de Docker con `sql_server_fei` en *running* y captura de VS Code ejecutando los procedimientos (figuras 18 y 19).
 - [ ] Rol y responsabilidad concreta de los integrantes 3, 4 y 5.
 - [ ] Reflexión individual de los integrantes 3, 4 y 5 (apartado 7.3 del reporte).
 - [x] Entorno reproducible y repositorio sin credenciales (`.env` y `.env.*` en `.gitignore`).

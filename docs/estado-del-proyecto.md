@@ -212,10 +212,15 @@ los tres notebooks y en la portada del `reporte-final.pdf`:
   reporte; las de Luis y Carlos ya están redactadas).
 
 ### B. Dos logos y dos capturas
-- Logotipos oficiales de la UV y de la FEI en la portada del reporte.
-- Captura del contenedor de Docker corriendo SQL Server (`docker ps` o el panel
-  de Docker Desktop con `sql_server_fei` en *running*).
-- Captura de VS Code ejecutando los procedimientos con la salida visible.
+
+**Ya resuelto (7 de diciembre).** El equipo los subió al Drive y quedaron
+integrados en el reporte y versionados en `04_entrega_final/evidencias/`:
+
+- Logotipos oficiales de la UV y de la FEI, en la portada del reporte.
+- Figura 18: salida de `docker ps` con `sql_server_fei` en estado *Up*
+  ejecutando `mcr.microsoft.com/mssql/server:2022-latest`.
+- Figura 19: VS Code ejecutando `sps_reporte_prestamos_usuario` desde el
+  notebook `02_reportes_dql.ipynb`, conectado a `BibliotecaFEI`.
 
 ### C. Opcional: ampliar el acervo
 Hoy el acervo cargado es el inventario real de tesis digitalizadas en CD: 5

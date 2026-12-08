@@ -173,7 +173,7 @@ verdaderas. Es honesto y es defendible; ocultarlo no.
 ### Limpieza aplicada a las respuestas del formulario
 - Matrículas normalizadas a mayúsculas y sin la `z` inicial (esa `z` es prefijo
   del correo, no de la matrícula).
-- `zs25014267@estudiantes.uv,mx` traía coma en lugar de punto: corregido.
+- `S25014267@estudiantes.uv,mx` traía coma en lugar de punto: corregido.
 - `zS23014037` venía sin dominio: se completó.
 - El tercer docente (José Guillermo Hernández Calderón) se registró con
   `numPersonal = 'SIN-DATO'` en lugar de inventarle un número.
@@ -203,13 +203,17 @@ los tres notebooks y en la portada del `reporte-final.pdf`:
 | Grupo | Bases de Datos, 3er semestre |
 | Docente | Max William Millan Martinez |
 | Fecha de entrega | 08/12/2026 |
-| Integrantes | Luis Antonio Cardenas Martinez (zs25024906), Carlos Alexander Castillo Sosa (zs25014308), Pablo Uriel Melchor Carrera (zs25014276), Sair Gamaliel Saucedo Luvian (zs25014261), Santiago Yacid Castillo Gonzalez (zs25014253) |
+| Integrantes | Luis Antonio Cardenas Martinez (S25024906), Carlos Alexander Castillo Sosa (S25014308), Pablo Uriel Melchor Carrera (S25014276), Sair Gamaliel Saucedo Luvian (S25014261), Santiago Yacid Castillo Gonzalez (S25014253) |
 
 **Sigue pendiente**, y es lo único que queda resaltado en ámbar en el PDF:
-- el **rol y la responsabilidad** de los integrantes 3, 4 y 5 (los de Luis y
-  Carlos ya están);
-- la **reflexión individual** de los integrantes 3, 4 y 5 (apartado 7.3 del
-  reporte; las de Luis y Carlos ya están redactadas).
+- el **rol y la responsabilidad** de los integrantes 4 (Sair) y 5 (Santiago);
+- la **reflexión individual** de esos mismos dos (apartado 7.3 del reporte).
+
+Las de Luis, Carlos y Pablo ya están puestas.
+
+> **Nota sobre las matrículas.** Van en el formato `S25014308`, sin la `z`
+> inicial: así están en `Estudiantes.matricula`. La `z` pertenece al correo
+> (`zs25014308@estudiantes.uv.mx`), no a la matrícula.
 
 ### B. Dos logos y dos capturas
 

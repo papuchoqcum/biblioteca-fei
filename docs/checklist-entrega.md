@@ -18,8 +18,8 @@ archivo corresponde al del `README.md`; la versión anterior de 35→40 puntos q
 - [x] Ningún marcador `[Completar]` ni `TODO` pendiente en el repositorio.
 - [x] Logotipos oficiales de la UV y de la FEI en PNG, en la portada del reporte.
 - [x] Captura de Docker con `sql_server_fei` en *running* y captura de VS Code ejecutando los procedimientos (figuras 18 y 19).
-- [ ] Rol y responsabilidad concreta de los integrantes 3, 4 y 5.
-- [ ] Reflexión individual de los integrantes 3, 4 y 5 (apartado 7.3 del reporte).
+- [ ] Rol y responsabilidad concreta de los integrantes 4 (Sair) y 5 (Santiago).
+- [ ] Reflexión individual de los integrantes 4 (Sair) y 5 (Santiago) (apartado 7.3 del reporte).
 - [x] Entorno reproducible y repositorio sin credenciales (`.env` y `.env.*` en `.gitignore`).
 - [ ] Sacar el archivo `.env` de la carpeta compartida de Drive: trae la contraseña de SQL Server.
 

@@ -8,7 +8,7 @@
 - Insertar logotipos oficiales de la Universidad Veracruzana y FEI.
 - Experiencia educativa: **Bases de Datos**.
 - Título: *Sistema de Gestión y Control para la Biblioteca de la FEI*.
-- Integrantes y roles: Luis Antonio Cardenas Martinez (Student CEO), Carlos Alexander Castillo Sosa (Especialista en Consultas DQL/SP), Pablo Uriel Melchor Carrera, Sair Gamaliel Saucedo Luvian y Santiago Yacid Castillo Gonzalez.
+- Integrantes y roles: Luis Antonio Cardenas Martinez (Student CEO), Carlos Alexander Castillo Sosa (Especialista en Consultas DQL/SP), Pablo Uriel Melchor Carrera (Analista de Requerimientos y Datos), Sair Gamaliel Saucedo Luvian y Santiago Yacid Castillo Gonzalez.
 - Equipo 4, grupo Bases de Datos 3er semestre.
 - Fecha de entrega: 08/12/2026. Docente: Max William Millan Martinez.
 
